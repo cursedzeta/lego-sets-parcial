@@ -1,0 +1,21 @@
+prod_id,set_name,prod_desc,theme,age_group,country,review_difficulty,piece_count,star_rating,list_price
+10001,Millennium Falcon,The fastest ship in the galaxy with detailed cockpit and removable panels,Star Wars,14+,United States,Very Hard,7541,4.8,849.99
+10002,Hogwarts Castle,Build the iconic wizarding school with moving staircases and secret passages,Harry Potter,16+,United Kingdom,Very Hard,6020,4.9,469.99
+10003,Creator Expert Taj Mahal,A stunning recreation of India's most famous monument,Architecture,18+,India,Very Hard,5923,4.7,369.99
+10004,Deep Sea Exploration Vessel,Discover underwater treasures with this detailed submarine,Technic,12+,Norway,Hard,4080,4.5,279.99
+10005,City Police Station,Complete police headquarters with jail cells and vehicles,City,8-12,Denmark,Medium,943,4.6,99.99
+10006,Friends Heartlake City Resort,Luxury resort with spa pool and restaurant,Friends,8+,Germany,Medium,1017,4.4,119.99
+10007,Ninjago Fire Dragon,Powerful dragon with poseable wings and flame elements,Ninjago,9+,Japan,Medium,563,4.7,79.99
+10008,Duplo My First Car Creations,Perfect introduction to building for toddlers,Duplo,18m+,Sweden,Easy,34,4.3,19.99
+10009,Speed Champions Ferrari F8 Tributo,Authentic Ferrari sports car in racing colors,Speed Champions,8+,Italy,Medium,275,4.5,24.99
+10010,Botanical Collection Bonsai Tree,Zen building experience with authentic details,Botanical Collection,18+,Japan,Hard,878,4.8,49.99
+10011,Marvel Hulkbuster,Massive mech suit with incredible articulation,Marvel,12+,United States,Hard,4049,4.6,549.99
+10012,Creator 3-in-1 Deep Sea Creatures,Build a shark whale or squid,Creator 3-in-1,7-12,Australia,Medium,230,4.2,15.99
+10013,Disney Princess Frozen Ice Palace,Elsa's magical ice castle with sliding elements,Disney Princess,6+,Finland,Medium,701,4.7,99.99
+10014,Jurassic World T-Rex Breakout,Escape the mighty T-Rex in this action-packed set,Jurassic World,8+,Costa Rica,Medium,150,4.4,39.99
+10015,Classic Medium Creative Brick Box,Perfect starter set with basic building instructions,Classic,4-99,Denmark,Easy,484,4.1,29.99
+10016,Architecture Statue of Liberty,Iconic symbol of freedom in brick form,Architecture,16+,United States,Hard,1685,4.9,119.99
+10017,Technic Liebherr Excavator,Realistic excavator with working hydraulics,Technic,12+,Germany,Very Hard,4108,4.8,449.99
+10018,Hidden Side Haunted High School,Augmented reality ghost hunting adventure,Hidden Side,9+,United States,Medium,1474,4.0,129.99
+10019,Minions Brick-built Kevin,Large minion figure with articulated arms,Minions,8+,France,Medium,876,4.3,69.99
+10020,Space Shuttle Discovery,NASA space shuttle with Hubble telescope,Space,18+,United States,Very Hard,2354,4.9,199.99
